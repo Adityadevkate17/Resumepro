@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Resume Generator</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1554774853-b415df9eeb92') no-repeat center center/cover;
+      position: relative;
+      color: white;
+    }
+
+    /* Overlay */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: -1;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    nav h1 {
+      font-size: 24px;
+      color: #00e0ff;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #00e0ff;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 85vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 15px;
+      color: #fff;
+      animation: fadeInDown 1s ease-in-out;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+      color: #ddd;
+      max-width: 600px;
+      animation: fadeInUp 1.5s ease-in-out;
+    }
+
+    .hero .btn {
+      padding: 12px 30px;
+      margin: 10px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.4s;
+      font-weight: bold;
+    }
+
+    .btn-primary {
+      background: #00e0ff;
+      color: #000;
+      box-shadow: 0 0 10px #00e0ff, 0 0 40px #00e0ff;
+    }
+
+    .btn-primary:hover {
+      background: #00b4cc;
+    }
+
+    .btn-secondary {
+      background: #ff4081;
+      color: #fff;
+      box-shadow: 0 0 10px #ff4081, 0 0 40px #ff4081;
+    }
+
+    .btn-secondary:hover {
+      background: #e91e63;
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+      from {opacity: 0; transform: translateY(-50px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(50px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+      }
+      .hero h2 {
+        font-size: 32px;
+      }
+      .hero p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>AI Resume Generator</h1>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Features</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Build Your Resume Smarter with AI</h2>
+    <p>Our intelligent resume builder creates job-ready resumes in minutes. Get smart AI suggestions and modern templates to stand out from the crowd.</p>
+    <div>
+      <button class="btn btn-primary" onclick="login()">Login</button>
+      <button class="btn btn-secondary" onclick="signup()">Sign Up</button>
+    </div>
+  </section>
+
+  <script>
+    function login() {
+      alert("Redirecting to Login Page...");
+      // window.location.href = "login.html";
+    }
+    function signup() {
+      alert("Redirecting to Sign Up Page...");
+      // window.location.href = "signup.html";
+    }
+  </script>
+</body>
+</html>
